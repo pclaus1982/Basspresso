@@ -1,0 +1,104 @@
+[
+  {
+    "key": "challenge-espresso",
+    "name": "☕ Espresso",
+    "description": "Corto e intenso: reacción rápida encontrando notas y octavas en el mástil. 10 ejercicios.",
+    "exerciseKeys": [
+      "fretboard-find-c",
+      "fretboard-find-g",
+      "fretboard-find-d",
+      "fretboard-find-a",
+      "fretboard-find-e",
+      "fretboard-find-b",
+      "fretboard-find-f",
+      "fretboard-octaves-g",
+      "fretboard-octaves-c",
+      "fretboard-octaves-d"
+    ]
+  },
+  {
+    "key": "challenge-cortado",
+    "name": "🥛 Cortado",
+    "description": "Fluidez cambiando de tonalidad: escalas mayores, menores y pentatónicas en distintas posiciones. 10 ejercicios.",
+    "exerciseKeys": [
+      "scale-pentatonic-major-g",
+      "scale-pentatonic-minor-e",
+      "scale-major-g-open",
+      "scale-major-c-open",
+      "scale-major-e-open",
+      "scale-major-d-position",
+      "scale-major-a-position",
+      "scale-minor-e-open",
+      "scale-minor-d-position",
+      "scale-minor-g-position"
+    ]
+  },
+  {
+    "key": "challenge-mocha",
+    "name": "🍫 Mocha",
+    "description": "Resistencia con arpegios en distintas tonalidades y calidades de acorde. 10 ejercicios.",
+    "exerciseKeys": [
+      "arpeggio-major-g-open",
+      "arpeggio-major-c-open",
+      "arpeggio-major-d-open",
+      "arpeggio-major-e-position",
+      "arpeggio-minor-a-open",
+      "arpeggio-minor-e-open",
+      "arpeggio-minor-d-position",
+      "arpeggio-minor-b-position",
+      "arpeggio-minor7-a",
+      "arpeggio-major7-c"
+    ]
+  },
+  {
+    "key": "challenge-macchiato",
+    "name": "🍮 Macchiato",
+    "description": "Sprint de teoría: tríadas, intervalos y relativas, contra reloj. 10 preguntas.",
+    "exerciseKeys": [
+      "harmony-quiz-note-names",
+      "harmony-quiz-note-names-2",
+      "harmony-quiz-triad-c-major",
+      "harmony-quiz-triad-a-minor",
+      "harmony-quiz-triad-g-3rd",
+      "harmony-quiz-triad-d-5th",
+      "harmony-quiz-interval-3rd-minor",
+      "harmony-quiz-interval-perfect-5th",
+      "harmony-quiz-interval-major-3rd",
+      "harmony-quiz-relative-minor"
+    ]
+  },
+  {
+    "key": "challenge-ristretto",
+    "name": "☕ Ristretto",
+    "description": "El más exigente: notas con sostenidos y bemoles, mástil completo, y modos avanzados. 10 ejercicios.",
+    "exerciseKeys": [
+      "fretboard-find-csharp",
+      "fretboard-find-fsharp",
+      "fretboard-find-gsharp",
+      "fretboard-find-asharp",
+      "fretboard-find-dsharp",
+      "fretboard-find-c-extended",
+      "fretboard-find-g-extended",
+      "fretboard-find-d-extended",
+      "scale-dorian-d",
+      "scale-mixolydian-g"
+    ]
+  },
+  {
+    "key": "challenge-lungo",
+    "name": "☕ Lungo",
+    "description": "Las 5 posiciones de la pentatónica menor de A, subiendo y bajando todo el mástil de punta a punta.",
+    "exerciseKeys": [
+      "scale-pentatonic-minor-a-box1",
+      "scale-pentatonic-minor-a-box2",
+      "scale-pentatonic-minor-a-box3",
+      "scale-pentatonic-minor-a-box4",
+      "scale-pentatonic-minor-a-box5",
+      "scale-pentatonic-minor-a-box5",
+      "scale-pentatonic-minor-a-box4",
+      "scale-pentatonic-minor-a-box3",
+      "scale-pentatonic-minor-a-box2",
+      "scale-pentatonic-minor-a-box1"
+    ]
+  }
+]

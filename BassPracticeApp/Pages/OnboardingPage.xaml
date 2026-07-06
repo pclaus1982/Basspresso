@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<ContentPage
+    x:Class="BassPracticeApp.OnboardingPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:BassPracticeApp"
+    Title="Bienvenido">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="24" Spacing="20">
+            <VerticalStackLayout Spacing="2">
+                <Label Text="TU DOSIS DIARIA DE BAJO" Style="{StaticResource MutedLabel}" TextColor="{StaticResource AppAccent}" FontAttributes="Bold" />
+                <Label Text="Bienvenido a Basspresso" Style="{StaticResource Headline}" />
+                <Label Text="Contanos un poco de vos para armar tu programa." Style="{StaticResource SubHeadline}" />
+            </VerticalStackLayout>
+
+            <Frame Style="{StaticResource Card}">
+                <VerticalStackLayout Spacing="8">
+                    <Label Text="¿Cómo te llamás?" FontSize="13" FontAttributes="Bold" />
+                    <Entry x:Name="NameEntry" Placeholder="Tu nombre" />
+                </VerticalStackLayout>
+            </Frame>
+
+            <Frame Style="{StaticResource Card}">
+                <VerticalStackLayout Spacing="10">
+                    <Grid ColumnDefinitions="*,Auto">
+                        <Label Text="Minutos por día" FontSize="13" FontAttributes="Bold" />
+                        <Label Grid.Column="1" x:Name="MinutesValueLabel" TextColor="{StaticResource AppAccent}" FontAttributes="Bold" />
+                    </Grid>
+                    <Slider x:Name="MinutesSlider" Minimum="10" Maximum="60" ValueChanged="OnMinutesChanged"
+                            MinimumTrackColor="{StaticResource AppAccent}" MaximumTrackColor="{StaticResource AppSurface2}" ThumbColor="{StaticResource AppAccent}" />
+                </VerticalStackLayout>
+            </Frame>
+
+            <Frame Style="{StaticResource Card}">
+                <VerticalStackLayout Spacing="12">
+                    <Label Text="Días de práctica" FontSize="13" FontAttributes="Bold" />
+                    <HorizontalStackLayout x:Name="DaysRow" Spacing="6" />
+                </VerticalStackLayout>
+            </Frame>
+
+            <Frame Style="{StaticResource Card}">
+                <VerticalStackLayout Spacing="12">
+                    <Label Text="¿Qué querés priorizar?" FontSize="13" FontAttributes="Bold" />
+                    <Label Text="Elegí una o más. Podés cambiarlo después en Ajustes." Style="{StaticResource MutedLabel}" />
+                    <FlexLayout x:Name="ObjectivesFlex" Wrap="Wrap" JustifyContent="Start" />
+                </VerticalStackLayout>
+            </Frame>
+
+            <Frame Style="{StaticResource Card}">
+                <VerticalStackLayout Spacing="10">
+                    <Label Text="O arrancá directo con un programa" FontSize="13" FontAttributes="Bold" />
+                    <Label Text="Un objetivo fijo y una cantidad de sesiones, como en Freeletics." Style="{StaticResource MutedLabel}" />
+                    <CollectionView x:Name="PlansList" SelectionMode="None" Margin="0,4,0,0">
+                        <CollectionView.ItemsLayout>
+                            <LinearItemsLayout Orientation="Vertical" ItemSpacing="8" />
+                        </CollectionView.ItemsLayout>
+                        <CollectionView.ItemTemplate>
+                            <DataTemplate x:DataType="local:OnboardingPlanRowVm">
+                                <Grid ColumnDefinitions="*,Auto" Padding="0,6">
+                                    <Grid.GestureRecognizers>
+                                        <TapGestureRecognizer Tapped="OnPlanTapped" CommandParameter="{Binding PlanId}" />
+                                    </Grid.GestureRecognizers>
+                                    <VerticalStackLayout Grid.Column="0" Spacing="1">
+                                        <Label Text="{Binding Name}" FontSize="13.5" FontAttributes="Bold" />
+                                        <Label Text="{Binding Goal}" Style="{StaticResource MutedLabel}" />
+                                    </VerticalStackLayout>
+                                    <Label Grid.Column="1" x:Name="SelectedMark" Text="{Binding SelectedMark}" TextColor="{StaticResource AppAccent}" FontAttributes="Bold" VerticalOptions="Center" />
+                                </Grid>
+                            </DataTemplate>
+                        </CollectionView.ItemTemplate>
+                    </CollectionView>
+                </VerticalStackLayout>
+            </Frame>
+
+            <Button Text="Empezar" Clicked="OnFinishClicked" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

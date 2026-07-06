@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="BassPracticeApp.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:BassPracticeApp"
+    Title="Basspresso"
+    FlyoutBehavior="Disabled">
+
+    <TabBar>
+        <ShellContent
+            Title="Hoy"
+            ContentTemplate="{DataTemplate local:TodayPage}"
+            Route="TodayPage" />
+        <ShellContent
+            Title="Planes"
+            ContentTemplate="{DataTemplate local:PlansPage}"
+            Route="PlansPage" />
+        <ShellContent
+            Title="Desafíos"
+            ContentTemplate="{DataTemplate local:ChallengesPage}"
+            Route="ChallengesPage" />
+        <ShellContent
+            Title="Progreso"
+            ContentTemplate="{DataTemplate local:ProgressPage}"
+            Route="ProgressPage" />
+        <ShellContent
+            Title="Ajustes"
+            ContentTemplate="{DataTemplate local:SettingsPage}"
+            Route="SettingsPage" />
+    </TabBar>
+
+</Shell>

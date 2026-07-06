@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<ContentPage
+    x:Class="BassPracticeApp.FretboardExercisePage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:controls="clr-namespace:BassPracticeApp.Controls"
+    Title="Mástil">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="24" Spacing="16">
+            <Label x:Name="TitleLabel" Style="{StaticResource Headline}" FontSize="22" />
+            <Label x:Name="InstructionsLabel" Style="{StaticResource SubHeadline}" />
+
+            <controls:FretboardView x:Name="Fretboard" HeightRequest="200" HorizontalOptions="Fill" />
+
+            <HorizontalStackLayout Spacing="16">
+                <Label Text="●" TextColor="{StaticResource AppGood}" FontSize="11" VerticalOptions="Center" />
+                <Label Text="correcto" Style="{StaticResource MutedLabel}" VerticalOptions="Center" />
+                <Label Text="●" TextColor="{StaticResource AppBad}" FontSize="11" VerticalOptions="Center" />
+                <Label Text="incorrecto" Style="{StaticResource MutedLabel}" VerticalOptions="Center" />
+            </HorizontalStackLayout>
+
+            <Frame Style="{StaticResource Card}">
+                <VerticalStackLayout Spacing="10">
+                    <Label x:Name="ScoreLabel" FontSize="30" FontAttributes="Bold" TextColor="{StaticResource AppAccent}" />
+                    <Label Text="posiciones encontradas" Style="{StaticResource MutedLabel}" />
+
+                    <BoxView HeightRequest="1" BackgroundColor="{StaticResource AppBorder}" Margin="0,6" />
+
+                    <Grid ColumnDefinitions="*,Auto">
+                        <Label Text="Tiempo" Style="{StaticResource MutedLabel}" />
+                        <Label Grid.Column="1" x:Name="TimeLabel" FontAttributes="Bold" />
+                    </Grid>
+                    <Grid ColumnDefinitions="*,Auto">
+                        <Label Text="Intentos" Style="{StaticResource MutedLabel}" />
+                        <Label Grid.Column="1" x:Name="AttemptsLabel" FontAttributes="Bold" />
+                    </Grid>
+
+                    <Button x:Name="FinishButton" Text="Terminar ejercicio" Clicked="OnFinishClicked" Margin="0,8,0,0" />
+                    <Button Text="Saltar ejercicio" Style="{StaticResource GhostButton}" Clicked="OnSkipClicked" />
+                </VerticalStackLayout>
+            </Frame>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

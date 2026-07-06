@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<ContentPage
+    x:Class="BassPracticeApp.ChallengesPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:BassPracticeApp"
+    Title="Desafíos">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="24" Spacing="16">
+            <VerticalStackLayout Spacing="2">
+                <Label Text="Desafíos" Style="{StaticResource Headline}" />
+                <Label Text="Siempre los mismos 10 ejercicios, para medir si mejorás de verdad." Style="{StaticResource SubHeadline}" />
+            </VerticalStackLayout>
+
+            <CollectionView x:Name="ChallengesList" SelectionMode="None">
+                <CollectionView.ItemsLayout>
+                    <LinearItemsLayout Orientation="Vertical" ItemSpacing="12" />
+                </CollectionView.ItemsLayout>
+                <CollectionView.ItemTemplate>
+                    <DataTemplate x:DataType="local:ChallengeRowVm">
+                        <Frame Style="{StaticResource Card}">
+                            <Frame.GestureRecognizers>
+                                <TapGestureRecognizer Tapped="OnChallengeTapped" CommandParameter="{Binding ChallengeId}" />
+                            </Frame.GestureRecognizers>
+                            <VerticalStackLayout Spacing="6">
+                                <Label Text="{Binding Name}" FontSize="17" FontAttributes="Bold" />
+                                <Label Text="{Binding Description}" Style="{StaticResource SubHeadline}" />
+                                <Label Text="{Binding BestLabel}" Style="{StaticResource AccentLabel}" FontSize="13" />
+                            </VerticalStackLayout>
+                        </Frame>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+            </CollectionView>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

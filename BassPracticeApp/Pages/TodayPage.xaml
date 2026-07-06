@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<ContentPage
+    x:Class="BassPracticeApp.TodayPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:BassPracticeApp"
+    xmlns:controls="clr-namespace:BassPracticeApp.Controls"
+    Title="Hoy">
+
+    <Grid>
+        <controls:BassSilhouetteView HorizontalOptions="Fill" VerticalOptions="Fill" />
+
+        <ScrollView>
+            <VerticalStackLayout Padding="24" Spacing="18">
+
+                <VerticalStackLayout Spacing="2">
+                    <Label Text="TU DOSIS DIARIA DE BAJO" Style="{StaticResource MutedLabel}" TextColor="{StaticResource AppAccent}" FontAttributes="Bold" />
+                    <Label Text="Rutina de hoy" Style="{StaticResource Headline}" />
+                </VerticalStackLayout>
+
+                <HorizontalStackLayout x:Name="WeekStrip" Spacing="8" HorizontalOptions="Center" />
+
+                <Frame x:Name="RestDayCard" Style="{StaticResource Card}" IsVisible="False">
+                    <VerticalStackLayout Spacing="10">
+                        <Label x:Name="RestDayTitleLabel" FontSize="17" FontAttributes="Bold" />
+                        <Label x:Name="RestDayLabel" Style="{StaticResource MutedLabel}" />
+                        <Button x:Name="PracticeAnywayButton" Text="Practicar igual" Clicked="OnPracticeAnywayClicked" Margin="0,6,0,0" />
+                    </VerticalStackLayout>
+                </Frame>
+
+                <Frame x:Name="RoutineCard" Style="{StaticResource Card}">
+                    <VerticalStackLayout Spacing="12">
+                        <Grid ColumnDefinitions="*,Auto">
+                            <Label Grid.Column="0" x:Name="SessionOrdinalLabel" FontSize="13" FontAttributes="Bold" TextColor="{StaticResource AppAccent}" VerticalOptions="Center" />
+                            <Label Grid.Column="1" x:Name="RoutineMetaLabel" Style="{StaticResource MutedLabel}" VerticalOptions="Center" />
+                        </Grid>
+
+                        <Label x:Name="ExerciseCountLabel" FontSize="19" FontAttributes="Bold" />
+
+                        <VerticalStackLayout x:Name="SessionBullets" Spacing="7" />
+
+                        <Button x:Name="StartButton" Text="Iniciar" Clicked="OnStartClicked" Margin="0,4,0,0" />
+                    </VerticalStackLayout>
+                </Frame>
+
+                <Frame Style="{StaticResource Card}">
+                    <VerticalStackLayout Spacing="4">
+                        <Label x:Name="StreakNumberLabel" FontSize="40" FontAttributes="Bold" TextColor="{StaticResource AppAccent}" />
+                        <Label Text="días seguidos practicando" Style="{StaticResource MutedLabel}" />
+                    </VerticalStackLayout>
+                </Frame>
+
+                <Frame Style="{StaticResource Card}">
+                    <VerticalStackLayout Spacing="10">
+                        <Label Text="Nivel por categoría" FontSize="13" FontAttributes="Bold" />
+                        <CollectionView x:Name="LevelsList" SelectionMode="None">
+                            <CollectionView.ItemTemplate>
+                                <DataTemplate x:DataType="local:CategoryLevelVm">
+                                    <Grid ColumnDefinitions="30,100,*" ColumnSpacing="10" Margin="0,6">
+                                        <controls:CategoryBadgeView Grid.Column="0" Category="{Binding Category}" Size="26" />
+                                        <Label Grid.Column="1" Text="{Binding CategoryLabel}" Style="{StaticResource MutedLabel}" VerticalOptions="Center" />
+                                        <Label Grid.Column="2" FontSize="15" VerticalOptions="Center">
+                                            <Label.FormattedText>
+                                                <FormattedString>
+                                                    <Span Text="{Binding FilledStars}" TextColor="{StaticResource AppAccent}" />
+                                                    <Span Text="{Binding EmptyStars}" TextColor="{StaticResource AppSurface2}" />
+                                                </FormattedString>
+                                            </Label.FormattedText>
+                                        </Label>
+                                    </Grid>
+                                </DataTemplate>
+                            </CollectionView.ItemTemplate>
+                        </CollectionView>
+                    </VerticalStackLayout>
+                </Frame>
+
+            </VerticalStackLayout>
+        </ScrollView>
+
+        <Grid x:Name="LoadingOverlay" BackgroundColor="{StaticResource AppBg}" IsVisible="False">
+            <VerticalStackLayout HorizontalOptions="Center" VerticalOptions="Center" Spacing="14">
+                <ActivityIndicator IsRunning="True" Color="{StaticResource AppAccent}" WidthRequest="40" HeightRequest="40" />
+                <Label Text="Armando tu programa…" TextColor="{StaticResource AppTextMuted}" FontSize="13.5" />
+            </VerticalStackLayout>
+        </Grid>
+    </Grid>
+</ContentPage>

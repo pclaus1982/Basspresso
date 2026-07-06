@@ -1,0 +1,46 @@
+# Build results
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio / Rider
+.vs/
+.vscode/
+*.user
+*.userosscache
+*.suo
+*.userprefs
+.idea/
+
+# .NET
+*.nupkg
+*.snupkg
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# MAUI / mobile publishing
+*.ipa
+*.apk
+*.aab
+*.appx
+*.appxbundle
+*.appxupload
+*.msix
+*.msixbundle
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local SQLite data (never commit user practice data)
+*.db3
+*.db3-journal

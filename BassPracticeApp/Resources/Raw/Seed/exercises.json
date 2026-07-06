@@ -1,0 +1,1112 @@
+[
+  {
+    "key": "warmup-finger-stretch",
+    "name": "Estiramiento de dedos",
+    "category": "Warmup",
+    "interactionType": "MetronomeGuided",
+    "objectiveDifficulty": 1,
+    "suggestedDurationSeconds": 90,
+    "instructions": "Sin tocar todavía: abrí y cerrá la mano, estirá cada dedo contra el pulgar, rotá las muñecas.",
+    "pattern": {
+      "bpm": null, "pattern": [], "timerSeconds": 90,
+      "steps": [
+        "Abrí bien la mano y estirá cada dedo hacia atrás con la otra mano, 5 segundos por dedo.",
+        "Cerrá el puño y volvé a abrir, 10 veces.",
+        "Rotá cada muñeca en círculos, 5 veces hacia cada lado."
+      ]
+    }
+  },
+  {
+    "key": "warmup-open-string-pluck",
+    "name": "Pulsación en cuerdas al aire",
+    "category": "Warmup",
+    "interactionType": "MetronomeGuided",
+    "objectiveDifficulty": 1,
+    "suggestedDurationSeconds": 60,
+    "instructions": "Tocá cada cuerda al aire (B-E-A-D-G) alternando dedos índice y medio, relajado, sin metrónomo.",
+    "pattern": {
+      "bpm": null, "pattern": [], "timerSeconds": 60,
+      "steps": [
+        "Pulsá la cuerda B (la más grave) con el dedo índice.",
+        "Pulsá la misma cuerda con el dedo medio.",
+        "Alterná índice y medio subiendo por las 5 cuerdas (B-E-A-D-G).",
+        "Volvé bajando de G a B con el mismo patrón, sin apuro."
+      ]
+    }
+  },
+  {
+    "key": "warmup-slow-chromatic",
+    "name": "Cromático lento de calentamiento",
+    "category": "Warmup",
+    "interactionType": "MetronomeGuided",
+    "objectiveDifficulty": 2,
+    "suggestedDurationSeconds": 120,
+    "instructions": "En la cuerda E, tocá los trastes 1-2-3-4 con un dedo por traste, muy lento, subiendo y bajando.",
+    "pattern": {
+      "bpm": 60, "pattern": ["1", "2", "3", "4"], "timerSeconds": 120,
+      "steps": [
+        "Ubicá los 4 dedos sobre los trastes 1-2-3-4 de la cuerda E, un dedo por traste.",
+        "Tocá en orden 1-2-3-4, bien lento y parejo.",
+        "Volvé en orden 4-3-2-1.",
+        "Repetí subiendo apenas la velocidad en cada vuelta."
+      ]
+    }
+  },
+
+  {
+    "key": "technique-chromatic-1234-e",
+    "name": "Cromáticos 1-2-3-4 en cuerda E",
+    "category": "Technique",
+    "interactionType": "MetronomeGuided",
+    "objectiveDifficulty": 2,
+    "suggestedDurationSeconds": 180,
+    "instructions": "Un dedo por traste (1-2-3-4), en la cuerda E, subiendo y bajando en el tempo marcado.",
+    "pattern": { "bpm": 70, "pattern": ["1", "2", "3", "4"], "timerSeconds": 180 }
+  },
+  {
+    "key": "technique-chromatic-1234-all-strings",
+    "name": "Cromáticos 1-2-3-4 en las 5 cuerdas",
+    "category": "Technique",
+    "interactionType": "MetronomeGuided",
+    "objectiveDifficulty": 4,
+    "suggestedDurationSeconds": 240,
+    "instructions": "El mismo patrón 1-2-3-4 pero recorriendo las 5 cuerdas de B a G sin pausas entre cuerdas.",
+    "pattern": { "bpm": 80, "pattern": ["1", "2", "3", "4"], "timerSeconds": 240 }
+  },
+  {
+    "key": "technique-chromatic-4321-fast",
+    "name": "Cromáticos 4-3-2-1 rápido",
+    "category": "Technique",
+    "interactionType": "MetronomeGuided",
+    "objectiveDifficulty": 5,
+    "suggestedDurationSeconds": 180,
+    "instructions": "Patrón invertido (4-3-2-1) en cuerda A, a tempo más exigente.",
+    "pattern": { "bpm": 100, "pattern": ["4", "3", "2", "1"], "timerSeconds": 180 }
+  },
+  {
+    "key": "technique-string-skip-alternate",
+    "name": "Salto de cuerdas alternado",
+    "category": "Technique",
+    "interactionType": "MetronomeGuided",
+    "objectiveDifficulty": 6,
+    "suggestedDurationSeconds": 180,
+    "instructions": "Tocá el traste 3 alternando entre cuerda E y cuerda D, saltando la cuerda A, sin perder el tempo.",
+    "pattern": { "bpm": 85, "pattern": ["E3", "D3"], "timerSeconds": 180 }
+  },
+  {
+    "key": "technique-muting-mutes",
+    "name": "Apagado de cuerdas (muting)",
+    "category": "Technique",
+    "interactionType": "MetronomeGuided",
+    "objectiveDifficulty": 5,
+    "suggestedDurationSeconds": 150,
+    "instructions": "Tocá una nota en la cuerda A y apagala inmediatamente con la mano izquierda antes del siguiente golpe.",
+    "pattern": { "bpm": 90, "pattern": ["A3", "mute"], "timerSeconds": 150 }
+  },
+  {
+    "key": "technique-legato-hammer-on",
+    "name": "Ligados: hammer-on",
+    "category": "Technique",
+    "interactionType": "MetronomeGuided",
+    "objectiveDifficulty": 6,
+    "suggestedDurationSeconds": 150,
+    "instructions": "En cuerda D, golpeá el traste 2 y ligá (hammer-on) al traste 4 sin pulsar de nuevo con la derecha.",
+    "pattern": { "bpm": 75, "pattern": ["D2", "D4-hammer"], "timerSeconds": 150 }
+  },
+
+  {
+    "key": "fretboard-find-c",
+    "name": "Encontrá todas las notas C",
+    "category": "Fretboard",
+    "interactionType": "FretboardInteractive",
+    "objectiveDifficulty": 3,
+    "suggestedDurationSeconds": 180,
+    "instructions": "Tocá en el diagrama cada posición donde haya un C, entre el traste 0 y 8.",
+    "pattern": { "targetNote": "C", "stringCount": 5, "fretRangeMin": 0, "fretRangeMax": 8 }
+  },
+  {
+    "key": "fretboard-find-g",
+    "name": "Encontrá todas las notas G",
+    "category": "Fretboard",
+    "interactionType": "FretboardInteractive",
+    "objectiveDifficulty": 3,
+    "suggestedDurationSeconds": 180,
+    "instructions": "Tocá en el diagrama cada posición donde haya un G, entre el traste 0 y 8.",
+    "pattern": { "targetNote": "G", "stringCount": 5, "fretRangeMin": 0, "fretRangeMax": 8 }
+  },
+  {
+    "key": "fretboard-find-d",
+    "name": "Encontrá todas las notas D",
+    "category": "Fretboard",
+    "interactionType": "FretboardInteractive",
+    "objectiveDifficulty": 3,
+    "suggestedDurationSeconds": 180,
+    "instructions": "Tocá en el diagrama cada posición donde haya un D, entre el traste 0 y 8.",
+    "pattern": { "targetNote": "D", "stringCount": 5, "fretRangeMin": 0, "fretRangeMax": 8 }
+  },
+  {
+    "key": "fretboard-find-a",
+    "name": "Encontrá todas las notas A",
+    "category": "Fretboard",
+    "interactionType": "FretboardInteractive",
+    "objectiveDifficulty": 3,
+    "suggestedDurationSeconds": 180,
+    "instructions": "Tocá en el diagrama cada posición donde haya un A, entre el traste 0 y 8.",
+    "pattern": { "targetNote": "A", "stringCount": 5, "fretRangeMin": 0, "fretRangeMax": 8 }
+  },
+  {
+    "key": "fretboard-find-e",
+    "name": "Encontrá todas las notas E",
+    "category": "Fretboard",
+    "interactionType": "FretboardInteractive",
+    "objectiveDifficulty": 3,
+    "suggestedDurationSeconds": 180,
+    "instructions": "Tocá en el diagrama cada posición donde haya un E, entre el traste 0 y 8.",
+    "pattern": { "targetNote": "E", "stringCount": 5, "fretRangeMin": 0, "fretRangeMax": 8 }
+  },
+  {
+    "key": "fretboard-find-b",
+    "name": "Encontrá todas las notas B",
+    "category": "Fretboard",
+    "interactionType": "FretboardInteractive",
+    "objectiveDifficulty": 4,
+    "suggestedDurationSeconds": 180,
+    "instructions": "Tocá en el diagrama cada posición donde haya un B, entre el traste 0 y 8.",
+    "pattern": { "targetNote": "B", "stringCount": 5, "fretRangeMin": 0, "fretRangeMax": 8 }
+  },
+  {
+    "key": "fretboard-find-f",
+    "name": "Encontrá todas las notas F",
+    "category": "Fretboard",
+    "interactionType": "FretboardInteractive",
+    "objectiveDifficulty": 4,
+    "suggestedDurationSeconds": 180,
+    "instructions": "Tocá en el diagrama cada posición donde haya un F, entre el traste 0 y 8.",
+    "pattern": { "targetNote": "F", "stringCount": 5, "fretRangeMin": 0, "fretRangeMax": 8 }
+  },
+  {
+    "key": "fretboard-find-c-extended",
+    "name": "Encontrá todas las notas C (mástil completo)",
+    "category": "Fretboard",
+    "interactionType": "FretboardInteractive",
+    "objectiveDifficulty": 7,
+    "suggestedDurationSeconds": 240,
+    "instructions": "Ahora entre el traste 0 y 15, en las 5 cuerdas: encontrá todas las notas C.",
+    "pattern": { "targetNote": "C", "stringCount": 5, "fretRangeMin": 0, "fretRangeMax": 15 }
+  },
+  {
+    "key": "fretboard-octaves-g",
+    "name": "Octavas de G",
+    "category": "Fretboard",
+    "interactionType": "FretboardInteractive",
+    "objectiveDifficulty": 5,
+    "suggestedDurationSeconds": 150,
+    "instructions": "Encontrá el patrón de octava (misma nota G, dos cuerdas más grave o más aguda) partiendo de la cuerda A.",
+    "pattern": { "targetNote": "G", "stringCount": 5, "fretRangeMin": 0, "fretRangeMax": 10, "octavePattern": true }
+  },
+
+  {
+    "key": "scale-major-g-open",
+    "name": "Escala mayor de G (posición abierta)",
+    "category": "Scales",
+    "interactionType": "FretboardInteractive",
+    "objectiveDifficulty": 4,
+    "suggestedDurationSeconds": 240,
+    "instructions": "Armá la escala mayor de G en posición abierta (trastes 0 a 4).",
+    "pattern": { "rootNote": "G", "scaleType": "major", "startFret": 0, "stringCount": 5 }
+  },
+  {
+    "key": "scale-major-c-open",
+    "name": "Escala mayor de C (posición abierta)",
+    "category": "Scales",
+    "interactionType": "FretboardInteractive",
+    "objectiveDifficulty": 4,
+    "suggestedDurationSeconds": 240,
+    "instructions": "Armá la escala mayor de C en posición abierta.",
+    "pattern": { "rootNote": "C", "scaleType": "major", "startFret": 0, "stringCount": 5 }
+  },
+  {
+    "key": "scale-major-d-position",
+    "name": "Escala mayor de D (5ta posición)",
+    "category": "Scales",
+    "interactionType": "FretboardInteractive",
+    "objectiveDifficulty": 6,
+    "suggestedDurationSeconds": 240,
+    "instructions": "Armá la escala mayor de D empezando en el traste 5, sin usar cuerdas al aire.",
+    "pattern": { "rootNote": "D", "scaleType": "major", "startFret": 5, "stringCount": 5 }
+  },
+  {
+    "key": "scale-major-a-position",
+    "name": "Escala mayor de A (posición)",
+    "category": "Scales",
+    "interactionType": "FretboardInteractive",
+    "objectiveDifficulty": 6,
+    "suggestedDurationSeconds": 240,
+    "instructions": "Armá la escala mayor de A partiendo del traste 5 en la cuerda E.",
+    "pattern": { "rootNote": "A", "scaleType": "major", "startFret": 5, "stringCount": 5 }
+  },
+  {
+    "key": "scale-minor-e-open",
+    "name": "Escala menor natural de E (posición abierta)",
+    "category": "Scales",
+    "interactionType": "FretboardInteractive",
+    "objectiveDifficulty": 5,
+    "suggestedDurationSeconds": 240,
+    "instructions": "Armá la escala menor natural de E en posición abierta.",
+    "pattern": { "rootNote": "E", "scaleType": "naturalMinor", "startFret": 0, "stringCount": 5 }
+  },
+  {
+    "key": "scale-minor-a-position",
+    "name": "Escala menor natural de A",
+    "category": "Scales",
+    "interactionType": "FretboardInteractive",
+    "objectiveDifficulty": 6,
+    "suggestedDurationSeconds": 240,
+    "instructions": "Armá la escala menor natural de A partiendo del traste 5.",
+    "pattern": { "rootNote": "A", "scaleType": "naturalMinor", "startFret": 5, "stringCount": 5 }
+  },
+  {
+    "key": "scale-pentatonic-major-g",
+    "name": "Pentatónica mayor de G",
+    "category": "Scales",
+    "interactionType": "FretboardInteractive",
+    "objectiveDifficulty": 3,
+    "suggestedDurationSeconds": 180,
+    "instructions": "Armá la escala pentatónica mayor de G en posición abierta.",
+    "pattern": { "rootNote": "G", "scaleType": "majorPentatonic", "startFret": 0, "stringCount": 5 }
+  },
+  {
+    "key": "scale-pentatonic-minor-e",
+    "name": "Pentatónica menor de E",
+    "category": "Scales",
+    "interactionType": "FretboardInteractive",
+    "objectiveDifficulty": 3,
+    "suggestedDurationSeconds": 180,
+    "instructions": "Armá la escala pentatónica menor de E en posición abierta.",
+    "pattern": { "rootNote": "E", "scaleType": "minorPentatonic", "startFret": 0, "stringCount": 5 }
+  },
+  {
+    "key": "scale-major-bb-position",
+    "name": "Escala mayor de Bb",
+    "category": "Scales",
+    "interactionType": "FretboardInteractive",
+    "objectiveDifficulty": 7,
+    "suggestedDurationSeconds": 240,
+    "instructions": "Armá la escala mayor de Bb partiendo del traste 6 en la cuerda A.",
+    "pattern": { "rootNote": "Bb", "scaleType": "major", "startFret": 6, "stringCount": 5 }
+  },
+
+  {
+    "key": "arpeggio-major-g-open",
+    "name": "Arpegio mayor de G (posición abierta)",
+    "category": "Arpeggios",
+    "interactionType": "FretboardInteractive",
+    "objectiveDifficulty": 4,
+    "suggestedDurationSeconds": 180,
+    "instructions": "Armá el arpegio de la tríada mayor de G (fundamental, 3ra, 5ta) en posición abierta.",
+    "pattern": { "rootNote": "G", "chordType": "major", "startFret": 0, "stringCount": 5 }
+  },
+  {
+    "key": "arpeggio-minor-d-position",
+    "name": "Arpegio menor de D",
+    "category": "Arpeggios",
+    "interactionType": "FretboardInteractive",
+    "objectiveDifficulty": 5,
+    "suggestedDurationSeconds": 180,
+    "instructions": "Armá el arpegio de la tríada menor de D partiendo del traste 5.",
+    "pattern": { "rootNote": "D", "chordType": "minor", "startFret": 5, "stringCount": 5 }
+  },
+  {
+    "key": "arpeggio-major-c-open",
+    "name": "Arpegio mayor de C (posición abierta)",
+    "category": "Arpeggios",
+    "interactionType": "FretboardInteractive",
+    "objectiveDifficulty": 4,
+    "suggestedDurationSeconds": 180,
+    "instructions": "Armá el arpegio de la tríada mayor de C en posición abierta.",
+    "pattern": { "rootNote": "C", "chordType": "major", "startFret": 0, "stringCount": 5 }
+  },
+  {
+    "key": "arpeggio-minor-a-open",
+    "name": "Arpegio menor de A (posición abierta)",
+    "category": "Arpeggios",
+    "interactionType": "FretboardInteractive",
+    "objectiveDifficulty": 4,
+    "suggestedDurationSeconds": 180,
+    "instructions": "Armá el arpegio de la tríada menor de A en posición abierta.",
+    "pattern": { "rootNote": "A", "chordType": "minor", "startFret": 0, "stringCount": 5 }
+  },
+  {
+    "key": "arpeggio-dominant7-g",
+    "name": "Arpegio de G7 (dominante)",
+    "category": "Arpeggios",
+    "interactionType": "FretboardInteractive",
+    "objectiveDifficulty": 7,
+    "suggestedDurationSeconds": 210,
+    "instructions": "Armá el arpegio de G7 (fundamental, 3ra, 5ta, 7ma menor) partiendo del traste 3.",
+    "pattern": { "rootNote": "G", "chordType": "dominant7", "startFret": 3, "stringCount": 5 }
+  },
+
+  {
+    "key": "harmony-quiz-note-names",
+    "name": "Nombres de nota en el mástil",
+    "category": "Harmony",
+    "interactionType": "Quiz",
+    "objectiveDifficulty": 2,
+    "suggestedDurationSeconds": 90,
+    "instructions": "¿Qué nota es el traste 3 de la cuerda A?",
+    "pattern": { "question": "¿Qué nota es el traste 3 de la cuerda A?", "options": ["C", "C#", "B", "D"], "correctIndex": 0 }
+  },
+  {
+    "key": "harmony-quiz-triad-g-3rd",
+    "name": "Tríada de G mayor: la 3ra",
+    "category": "Harmony",
+    "interactionType": "Quiz",
+    "objectiveDifficulty": 4,
+    "suggestedDurationSeconds": 90,
+    "instructions": "¿Cuál es la 3ra de la tríada de G mayor?",
+    "pattern": { "question": "¿Cuál es la 3ra de la tríada de G mayor?", "options": ["B", "Bb", "C", "D"], "correctIndex": 0 }
+  },
+  {
+    "key": "harmony-quiz-triad-d-5th",
+    "name": "Tríada de D mayor: la 5ta",
+    "category": "Harmony",
+    "interactionType": "Quiz",
+    "objectiveDifficulty": 4,
+    "suggestedDurationSeconds": 90,
+    "instructions": "¿Cuál es la 5ta de la tríada de D mayor?",
+    "pattern": { "question": "¿Cuál es la 5ta de la tríada de D mayor?", "options": ["A", "G", "F#", "B"], "correctIndex": 0 }
+  },
+  {
+    "key": "harmony-quiz-interval-3rd-minor",
+    "name": "Intervalos: 3ra menor",
+    "category": "Harmony",
+    "interactionType": "Quiz",
+    "objectiveDifficulty": 5,
+    "suggestedDurationSeconds": 90,
+    "instructions": "¿A qué nota corresponde una 3ra menor arriba de A?",
+    "pattern": { "question": "¿A qué nota corresponde una 3ra menor arriba de A?", "options": ["C", "C#", "B", "D"], "correctIndex": 0 }
+  },
+  {
+    "key": "harmony-quiz-relative-minor",
+    "name": "Relativas menores",
+    "category": "Harmony",
+    "interactionType": "Quiz",
+    "objectiveDifficulty": 5,
+    "suggestedDurationSeconds": 90,
+    "instructions": "¿Cuál es la relativa menor de C mayor?",
+    "pattern": { "question": "¿Cuál es la relativa menor de C mayor?", "options": ["A menor", "E menor", "D menor", "G menor"], "correctIndex": 0 }
+  },
+  {
+    "key": "harmony-quiz-chord-inversion",
+    "name": "Tríadas: primera inversión",
+    "category": "Harmony",
+    "interactionType": "Quiz",
+    "objectiveDifficulty": 7,
+    "suggestedDurationSeconds": 100,
+    "instructions": "En la primera inversión de una tríada de C mayor, ¿qué nota va en el bajo?",
+    "pattern": { "question": "En la primera inversión de una tríada de C mayor, ¿qué nota va en el bajo?", "options": ["E", "C", "G", "B"], "correctIndex": 0 }
+  },
+  {
+    "key": "harmony-quiz-circle-of-fifths",
+    "name": "Círculo de quintas: vecinos de G",
+    "category": "Harmony",
+    "interactionType": "Quiz",
+    "objectiveDifficulty": 6,
+    "suggestedDurationSeconds": 100,
+    "instructions": "En el círculo de quintas, ¿qué tonalidad está inmediatamente después de G (sentido horario)?",
+    "pattern": { "question": "En el círculo de quintas, ¿qué tonalidad está inmediatamente después de G (sentido horario)?", "options": ["D", "C", "A", "E"], "correctIndex": 0 }
+  },
+
+  {
+    "key": "rhythm-quarter-notes-groove",
+    "name": "Groove simple en negras",
+    "category": "Rhythm",
+    "interactionType": "MetronomeGuided",
+    "objectiveDifficulty": 2,
+    "suggestedDurationSeconds": 180,
+    "instructions": "Tocá la fundamental en negras (R = raíz), siguiendo el metrónomo sin apurarte ni atrasarte.",
+    "pattern": { "bpm": 80, "pattern": ["R", "R", "R", "R"], "timerSeconds": 180 }
+  },
+  {
+    "key": "rhythm-eighth-notes-groove",
+    "name": "Groove en corcheas",
+    "category": "Rhythm",
+    "interactionType": "MetronomeGuided",
+    "objectiveDifficulty": 4,
+    "suggestedDurationSeconds": 180,
+    "instructions": "Patrón raíz-octava en corcheas (R-8-R-8), manteniendo el pulso parejo.",
+    "pattern": { "bpm": 92, "pattern": ["R", "8", "R", "8"], "timerSeconds": 180 }
+  },
+  {
+    "key": "rhythm-simple-groove-metronome",
+    "name": "Groove simple con metrónomo",
+    "category": "Rhythm",
+    "interactionType": "MetronomeGuided",
+    "objectiveDifficulty": 3,
+    "suggestedDurationSeconds": 240,
+    "instructions": "Alterná raíz y quinta con el patrón R-R-5-R, apoyado en el metrónomo.",
+    "pattern": { "bpm": 92, "pattern": ["R", "R", "5", "R"], "timerSeconds": 240 }
+  },
+  {
+    "key": "rhythm-syncopation-intro",
+    "name": "Introducción a la síncopa",
+    "category": "Rhythm",
+    "interactionType": "MetronomeGuided",
+    "objectiveDifficulty": 7,
+    "suggestedDurationSeconds": 210,
+    "instructions": "Patrón sincopado: tocá anticipando el tercer tiempo por una corchea.",
+    "pattern": { "bpm": 85, "pattern": ["R", "-", "8-anticipated", "R"], "timerSeconds": 210 }
+  },
+  {
+    "key": "rhythm-sixteenth-subdivision",
+    "name": "Subdivisión en semicorcheas",
+    "category": "Rhythm",
+    "interactionType": "MetronomeGuided",
+    "objectiveDifficulty": 8,
+    "suggestedDurationSeconds": 210,
+    "instructions": "Tocá la fundamental en semicorcheas parejas, bien apoyado en el clic.",
+    "pattern": { "bpm": 78, "pattern": ["R", "R", "R", "R", "R", "R", "R", "R"], "timerSeconds": 210 }
+  },
+
+  {
+    "key": "warmup-wrist-rotation",
+    "name": "Rotación de muñeca",
+    "category": "Warmup",
+    "interactionType": "MetronomeGuided",
+    "objectiveDifficulty": 1,
+    "suggestedDurationSeconds": 60,
+    "instructions": "Sacudí las manos y rotá las muñecas suavemente en ambos sentidos antes de empezar.",
+    "pattern": {
+      "bpm": null, "pattern": [], "timerSeconds": 60,
+      "steps": [
+        "Sacudí ambas manos como si te las estuvieras secando.",
+        "Rotá la muñeca derecha en círculos, 5 veces en cada sentido.",
+        "Repetí con la muñeca izquierda."
+      ]
+    }
+  },
+  {
+    "key": "warmup-finger-independence",
+    "name": "Independencia de dedos",
+    "category": "Warmup",
+    "interactionType": "MetronomeGuided",
+    "objectiveDifficulty": 2,
+    "suggestedDurationSeconds": 100,
+    "instructions": "En la cuerda A, apoyá los 4 dedos en los trastes 1-2-3-4 y levantá uno por vez sin mover los demás.",
+    "pattern": {
+      "bpm": 55, "pattern": ["1", "2", "3", "4"], "timerSeconds": 100,
+      "steps": [
+        "Apoyá los 4 dedos en los trastes 1-2-3-4 de la cuerda A, uno por traste.",
+        "Levantá solo el dedo 1 sin mover los demás, y volvé a apoyarlo.",
+        "Repetí lo mismo con el dedo 2, después el 3, después el 4.",
+        "Probá combinaciones: levantar 2 dedos a la vez mientras los otros quedan quietos."
+      ]
+    }
+  },
+  {
+    "key": "warmup-open-string-rhythm",
+    "name": "Cuerdas al aire con ritmo",
+    "category": "Warmup",
+    "interactionType": "MetronomeGuided",
+    "objectiveDifficulty": 1,
+    "suggestedDurationSeconds": 90,
+    "instructions": "Tocá las 5 cuerdas al aire en negras, de grave a agudo y de vuelta, bien relajado.",
+    "pattern": {
+      "bpm": 65, "pattern": ["B", "E", "A", "D", "G"], "timerSeconds": 90,
+      "steps": [
+        "Tocá la cuerda B al aire en negras, 4 veces seguidas.",
+        "Seguí igual con E, después A, después D, y por último G.",
+        "Volvé de G a B en el mismo orden, negra por negra.",
+        "Repetí todo el recorrido una vez más, bien relajado."
+      ]
+    }
+  },
+
+  {
+    "key": "technique-chromatic-1234-d-string",
+    "name": "Cromáticos 1-2-3-4 en cuerda D",
+    "category": "Technique",
+    "interactionType": "MetronomeGuided",
+    "objectiveDifficulty": 3,
+    "suggestedDurationSeconds": 180,
+    "instructions": "Mismo patrón 1-2-3-4 pero en la cuerda D, prestando atención a la afinación.",
+    "pattern": { "bpm": 75, "pattern": ["1", "2", "3", "4"], "timerSeconds": 180 }
+  },
+  {
+    "key": "technique-raking",
+    "name": "Raking entre cuerdas",
+    "category": "Technique",
+    "interactionType": "MetronomeGuided",
+    "objectiveDifficulty": 6,
+    "suggestedDurationSeconds": 150,
+    "instructions": "Tocá el traste 2 en la cuerda A y arrastrá el mismo dedo a la cuerda D sin volver a pulsar con la derecha.",
+    "pattern": { "bpm": 80, "pattern": ["A2-rake", "D2"], "timerSeconds": 150 }
+  },
+  {
+    "key": "technique-thumb-anchor-consistency",
+    "name": "Consistencia con pulgar de apoyo",
+    "category": "Technique",
+    "interactionType": "MetronomeGuided",
+    "objectiveDifficulty": 4,
+    "suggestedDurationSeconds": 150,
+    "instructions": "Apoyá el pulgar en la pastilla y tocá negras en cuerda E manteniendo el volumen parejo entre golpes.",
+    "pattern": { "bpm": 85, "pattern": ["E", "E", "E", "E"], "timerSeconds": 150 }
+  },
+  {
+    "key": "technique-double-stops",
+    "name": "Dobles cuerdas (double stops)",
+    "category": "Technique",
+    "interactionType": "MetronomeGuided",
+    "objectiveDifficulty": 7,
+    "suggestedDurationSeconds": 150,
+    "instructions": "Pulsá simultáneamente la cuerda A y D al traste 2, controlando que suenen parejas.",
+    "pattern": { "bpm": 70, "pattern": ["A2+D2"], "timerSeconds": 150 }
+  },
+  {
+    "key": "technique-position-shift-smooth",
+    "name": "Cambio de posición suave",
+    "category": "Technique",
+    "interactionType": "MetronomeGuided",
+    "objectiveDifficulty": 6,
+    "suggestedDurationSeconds": 150,
+    "instructions": "Deslizá la mano del traste 3 al traste 7 en la cuerda D sin perder el tempo ni hacer ruido de más.",
+    "pattern": { "bpm": 75, "pattern": ["D3", "D7-shift"], "timerSeconds": 150 }
+  },
+  {
+    "key": "technique-ghost-notes",
+    "name": "Notas fantasma (ghost notes)",
+    "category": "Technique",
+    "interactionType": "MetronomeGuided",
+    "objectiveDifficulty": 7,
+    "suggestedDurationSeconds": 150,
+    "instructions": "Intercalá una nota apagada (percusiva, sin altura definida) entre cada negra de la cuerda E.",
+    "pattern": { "bpm": 85, "pattern": ["E", "ghost", "E", "ghost"], "timerSeconds": 150 }
+  },
+
+  {
+    "key": "fretboard-find-csharp",
+    "name": "Encontrá todas las notas C#",
+    "category": "Fretboard",
+    "interactionType": "FretboardInteractive",
+    "objectiveDifficulty": 5,
+    "suggestedDurationSeconds": 180,
+    "instructions": "Tocá en el diagrama cada posición donde haya un C#, entre el traste 0 y 8.",
+    "pattern": { "targetNote": "C#", "stringCount": 5, "fretRangeMin": 0, "fretRangeMax": 8 }
+  },
+  {
+    "key": "fretboard-find-fsharp",
+    "name": "Encontrá todas las notas F#",
+    "category": "Fretboard",
+    "interactionType": "FretboardInteractive",
+    "objectiveDifficulty": 5,
+    "suggestedDurationSeconds": 180,
+    "instructions": "Tocá en el diagrama cada posición donde haya un F#, entre el traste 0 y 8.",
+    "pattern": { "targetNote": "F#", "stringCount": 5, "fretRangeMin": 0, "fretRangeMax": 8 }
+  },
+  {
+    "key": "fretboard-find-gsharp",
+    "name": "Encontrá todas las notas G#",
+    "category": "Fretboard",
+    "interactionType": "FretboardInteractive",
+    "objectiveDifficulty": 5,
+    "suggestedDurationSeconds": 180,
+    "instructions": "Tocá en el diagrama cada posición donde haya un G#, entre el traste 0 y 8.",
+    "pattern": { "targetNote": "G#", "stringCount": 5, "fretRangeMin": 0, "fretRangeMax": 8 }
+  },
+  {
+    "key": "fretboard-find-asharp",
+    "name": "Encontrá todas las notas Bb",
+    "category": "Fretboard",
+    "interactionType": "FretboardInteractive",
+    "objectiveDifficulty": 5,
+    "suggestedDurationSeconds": 180,
+    "instructions": "Tocá en el diagrama cada posición donde haya un Bb, entre el traste 0 y 8.",
+    "pattern": { "targetNote": "Bb", "stringCount": 5, "fretRangeMin": 0, "fretRangeMax": 8 }
+  },
+  {
+    "key": "fretboard-find-dsharp",
+    "name": "Encontrá todas las notas Eb",
+    "category": "Fretboard",
+    "interactionType": "FretboardInteractive",
+    "objectiveDifficulty": 5,
+    "suggestedDurationSeconds": 180,
+    "instructions": "Tocá en el diagrama cada posición donde haya un Eb, entre el traste 0 y 8.",
+    "pattern": { "targetNote": "Eb", "stringCount": 5, "fretRangeMin": 0, "fretRangeMax": 8 }
+  },
+  {
+    "key": "fretboard-find-g-extended",
+    "name": "Encontrá todas las notas G (mástil completo)",
+    "category": "Fretboard",
+    "interactionType": "FretboardInteractive",
+    "objectiveDifficulty": 7,
+    "suggestedDurationSeconds": 240,
+    "instructions": "Entre el traste 0 y 15, en las 5 cuerdas: encontrá todas las notas G.",
+    "pattern": { "targetNote": "G", "stringCount": 5, "fretRangeMin": 0, "fretRangeMax": 15 }
+  },
+  {
+    "key": "fretboard-find-d-extended",
+    "name": "Encontrá todas las notas D (mástil completo)",
+    "category": "Fretboard",
+    "interactionType": "FretboardInteractive",
+    "objectiveDifficulty": 7,
+    "suggestedDurationSeconds": 240,
+    "instructions": "Entre el traste 0 y 15, en las 5 cuerdas: encontrá todas las notas D.",
+    "pattern": { "targetNote": "D", "stringCount": 5, "fretRangeMin": 0, "fretRangeMax": 15 }
+  },
+  {
+    "key": "fretboard-octaves-c",
+    "name": "Octavas de C",
+    "category": "Fretboard",
+    "interactionType": "FretboardInteractive",
+    "objectiveDifficulty": 5,
+    "suggestedDurationSeconds": 150,
+    "instructions": "Encontrá el patrón de octava de C partiendo de la cuerda E.",
+    "pattern": { "targetNote": "C", "stringCount": 5, "fretRangeMin": 0, "fretRangeMax": 10, "octavePattern": true }
+  },
+  {
+    "key": "fretboard-octaves-d",
+    "name": "Octavas de D",
+    "category": "Fretboard",
+    "interactionType": "FretboardInteractive",
+    "objectiveDifficulty": 5,
+    "suggestedDurationSeconds": 150,
+    "instructions": "Encontrá el patrón de octava de D partiendo de la cuerda A.",
+    "pattern": { "targetNote": "D", "stringCount": 5, "fretRangeMin": 0, "fretRangeMax": 10, "octavePattern": true }
+  },
+
+  {
+    "key": "scale-major-e-open",
+    "name": "Escala mayor de E (posición abierta)",
+    "category": "Scales",
+    "interactionType": "FretboardInteractive",
+    "objectiveDifficulty": 4,
+    "suggestedDurationSeconds": 240,
+    "instructions": "Armá la escala mayor de E en posición abierta.",
+    "pattern": { "rootNote": "E", "scaleType": "major", "startFret": 0, "stringCount": 5 }
+  },
+  {
+    "key": "scale-major-f-position",
+    "name": "Escala mayor de F",
+    "category": "Scales",
+    "interactionType": "FretboardInteractive",
+    "objectiveDifficulty": 6,
+    "suggestedDurationSeconds": 240,
+    "instructions": "Armá la escala mayor de F partiendo del traste 1 en la cuerda E.",
+    "pattern": { "rootNote": "F", "scaleType": "major", "startFret": 1, "stringCount": 5 }
+  },
+  {
+    "key": "scale-major-b-position",
+    "name": "Escala mayor de B",
+    "category": "Scales",
+    "interactionType": "FretboardInteractive",
+    "objectiveDifficulty": 7,
+    "suggestedDurationSeconds": 240,
+    "instructions": "Armá la escala mayor de B partiendo del traste 7 en la cuerda E.",
+    "pattern": { "rootNote": "B", "scaleType": "major", "startFret": 7, "stringCount": 5 }
+  },
+  {
+    "key": "scale-major-eb-position",
+    "name": "Escala mayor de Eb",
+    "category": "Scales",
+    "interactionType": "FretboardInteractive",
+    "objectiveDifficulty": 7,
+    "suggestedDurationSeconds": 240,
+    "instructions": "Armá la escala mayor de Eb partiendo del traste 6 en la cuerda B.",
+    "pattern": { "rootNote": "Eb", "scaleType": "major", "startFret": 6, "stringCount": 5 }
+  },
+  {
+    "key": "scale-minor-b-position",
+    "name": "Escala menor natural de B",
+    "category": "Scales",
+    "interactionType": "FretboardInteractive",
+    "objectiveDifficulty": 6,
+    "suggestedDurationSeconds": 240,
+    "instructions": "Armá la escala menor natural de B partiendo del traste 7.",
+    "pattern": { "rootNote": "B", "scaleType": "naturalMinor", "startFret": 7, "stringCount": 5 }
+  },
+  {
+    "key": "scale-minor-c-position",
+    "name": "Escala menor natural de C",
+    "category": "Scales",
+    "interactionType": "FretboardInteractive",
+    "objectiveDifficulty": 6,
+    "suggestedDurationSeconds": 240,
+    "instructions": "Armá la escala menor natural de C partiendo del traste 3 en la cuerda A.",
+    "pattern": { "rootNote": "C", "scaleType": "naturalMinor", "startFret": 3, "stringCount": 5 }
+  },
+  {
+    "key": "scale-minor-d-position",
+    "name": "Escala menor natural de D",
+    "category": "Scales",
+    "interactionType": "FretboardInteractive",
+    "objectiveDifficulty": 5,
+    "suggestedDurationSeconds": 240,
+    "instructions": "Armá la escala menor natural de D partiendo del traste 5.",
+    "pattern": { "rootNote": "D", "scaleType": "naturalMinor", "startFret": 5, "stringCount": 5 }
+  },
+  {
+    "key": "scale-minor-g-position",
+    "name": "Escala menor natural de G",
+    "category": "Scales",
+    "interactionType": "FretboardInteractive",
+    "objectiveDifficulty": 5,
+    "suggestedDurationSeconds": 240,
+    "instructions": "Armá la escala menor natural de G partiendo del traste 3 en la cuerda E.",
+    "pattern": { "rootNote": "G", "scaleType": "naturalMinor", "startFret": 3, "stringCount": 5 }
+  },
+  {
+    "key": "scale-pentatonic-major-c",
+    "name": "Pentatónica mayor de C",
+    "category": "Scales",
+    "interactionType": "FretboardInteractive",
+    "objectiveDifficulty": 3,
+    "suggestedDurationSeconds": 180,
+    "instructions": "Armá la escala pentatónica mayor de C en posición abierta.",
+    "pattern": { "rootNote": "C", "scaleType": "majorPentatonic", "startFret": 0, "stringCount": 5 }
+  },
+  {
+    "key": "scale-pentatonic-major-d",
+    "name": "Pentatónica mayor de D",
+    "category": "Scales",
+    "interactionType": "FretboardInteractive",
+    "objectiveDifficulty": 4,
+    "suggestedDurationSeconds": 180,
+    "instructions": "Armá la escala pentatónica mayor de D partiendo del traste 5.",
+    "pattern": { "rootNote": "D", "scaleType": "majorPentatonic", "startFret": 5, "stringCount": 5 }
+  },
+  {
+    "key": "scale-pentatonic-minor-a",
+    "name": "Pentatónica menor de A",
+    "category": "Scales",
+    "interactionType": "FretboardInteractive",
+    "objectiveDifficulty": 3,
+    "suggestedDurationSeconds": 180,
+    "instructions": "Armá la escala pentatónica menor de A en posición abierta.",
+    "pattern": { "rootNote": "A", "scaleType": "minorPentatonic", "startFret": 0, "stringCount": 5 }
+  },
+  {
+    "key": "scale-pentatonic-minor-d",
+    "name": "Pentatónica menor de D",
+    "category": "Scales",
+    "interactionType": "FretboardInteractive",
+    "objectiveDifficulty": 4,
+    "suggestedDurationSeconds": 180,
+    "instructions": "Armá la escala pentatónica menor de D partiendo del traste 5.",
+    "pattern": { "rootNote": "D", "scaleType": "minorPentatonic", "startFret": 5, "stringCount": 5 }
+  },
+  {
+    "key": "scale-dorian-d",
+    "name": "Modo dórico de D",
+    "category": "Scales",
+    "interactionType": "FretboardInteractive",
+    "objectiveDifficulty": 8,
+    "suggestedDurationSeconds": 240,
+    "instructions": "Armá el modo dórico de D partiendo del traste 5 en la cuerda A.",
+    "pattern": { "rootNote": "D", "scaleType": "dorian", "startFret": 5, "stringCount": 5 }
+  },
+  {
+    "key": "scale-mixolydian-g",
+    "name": "Modo mixolidio de G",
+    "category": "Scales",
+    "interactionType": "FretboardInteractive",
+    "objectiveDifficulty": 8,
+    "suggestedDurationSeconds": 240,
+    "instructions": "Armá el modo mixolidio de G partiendo del traste 3 en la cuerda E.",
+    "pattern": { "rootNote": "G", "scaleType": "mixolydian", "startFret": 3, "stringCount": 5 }
+  },
+
+  {
+    "key": "arpeggio-major-d-open",
+    "name": "Arpegio mayor de D (posición abierta)",
+    "category": "Arpeggios",
+    "interactionType": "FretboardInteractive",
+    "objectiveDifficulty": 4,
+    "suggestedDurationSeconds": 180,
+    "instructions": "Armá el arpegio de la tríada mayor de D en posición abierta.",
+    "pattern": { "rootNote": "D", "chordType": "major", "startFret": 0, "stringCount": 5 }
+  },
+  {
+    "key": "arpeggio-major-e-position",
+    "name": "Arpegio mayor de E",
+    "category": "Arpeggios",
+    "interactionType": "FretboardInteractive",
+    "objectiveDifficulty": 5,
+    "suggestedDurationSeconds": 180,
+    "instructions": "Armá el arpegio de la tríada mayor de E partiendo del traste 0 en la cuerda E.",
+    "pattern": { "rootNote": "E", "chordType": "major", "startFret": 0, "stringCount": 5 }
+  },
+  {
+    "key": "arpeggio-minor-e-open",
+    "name": "Arpegio menor de E (posición abierta)",
+    "category": "Arpeggios",
+    "interactionType": "FretboardInteractive",
+    "objectiveDifficulty": 4,
+    "suggestedDurationSeconds": 180,
+    "instructions": "Armá el arpegio de la tríada menor de E en posición abierta.",
+    "pattern": { "rootNote": "E", "chordType": "minor", "startFret": 0, "stringCount": 5 }
+  },
+  {
+    "key": "arpeggio-minor-b-position",
+    "name": "Arpegio menor de B",
+    "category": "Arpeggios",
+    "interactionType": "FretboardInteractive",
+    "objectiveDifficulty": 6,
+    "suggestedDurationSeconds": 180,
+    "instructions": "Armá el arpegio de la tríada menor de B partiendo del traste 7.",
+    "pattern": { "rootNote": "B", "chordType": "minor", "startFret": 7, "stringCount": 5 }
+  },
+  {
+    "key": "arpeggio-minor7-a",
+    "name": "Arpegio de Am7",
+    "category": "Arpeggios",
+    "interactionType": "FretboardInteractive",
+    "objectiveDifficulty": 6,
+    "suggestedDurationSeconds": 210,
+    "instructions": "Armá el arpegio de Am7 (fundamental, 3ra menor, 5ta, 7ma menor) en posición abierta.",
+    "pattern": { "rootNote": "A", "chordType": "minor7", "startFret": 0, "stringCount": 5 }
+  },
+  {
+    "key": "arpeggio-major7-c",
+    "name": "Arpegio de Cmaj7",
+    "category": "Arpeggios",
+    "interactionType": "FretboardInteractive",
+    "objectiveDifficulty": 7,
+    "suggestedDurationSeconds": 210,
+    "instructions": "Armá el arpegio de Cmaj7 (fundamental, 3ra, 5ta, 7ma mayor) en posición abierta.",
+    "pattern": { "rootNote": "C", "chordType": "major7", "startFret": 0, "stringCount": 5 }
+  },
+  {
+    "key": "arpeggio-dominant7-c",
+    "name": "Arpegio de C7 (dominante)",
+    "category": "Arpeggios",
+    "interactionType": "FretboardInteractive",
+    "objectiveDifficulty": 7,
+    "suggestedDurationSeconds": 210,
+    "instructions": "Armá el arpegio de C7 partiendo del traste 3 en la cuerda A.",
+    "pattern": { "rootNote": "C", "chordType": "dominant7", "startFret": 3, "stringCount": 5 }
+  },
+  {
+    "key": "arpeggio-dominant7-d",
+    "name": "Arpegio de D7 (dominante)",
+    "category": "Arpeggios",
+    "interactionType": "FretboardInteractive",
+    "objectiveDifficulty": 7,
+    "suggestedDurationSeconds": 210,
+    "instructions": "Armá el arpegio de D7 partiendo del traste 5 en la cuerda A.",
+    "pattern": { "rootNote": "D", "chordType": "dominant7", "startFret": 5, "stringCount": 5 }
+  },
+
+  {
+    "key": "harmony-quiz-note-names-2",
+    "name": "Nombres de nota: cuerda D",
+    "category": "Harmony",
+    "interactionType": "Quiz",
+    "objectiveDifficulty": 2,
+    "suggestedDurationSeconds": 90,
+    "instructions": "¿Qué nota es el traste 5 de la cuerda D?",
+    "pattern": { "question": "¿Qué nota es el traste 5 de la cuerda D?", "options": ["G", "F#", "A", "F"], "correctIndex": 0 }
+  },
+  {
+    "key": "harmony-quiz-triad-c-major",
+    "name": "Tríada de C mayor: notas",
+    "category": "Harmony",
+    "interactionType": "Quiz",
+    "objectiveDifficulty": 3,
+    "suggestedDurationSeconds": 90,
+    "instructions": "¿Cuáles son las 3 notas de la tríada de C mayor?",
+    "pattern": { "question": "¿Cuáles son las 3 notas de la tríada de C mayor?", "options": ["C-E-G", "C-Eb-G", "C-E-G#", "C-F-G"], "correctIndex": 0 }
+  },
+  {
+    "key": "harmony-quiz-triad-a-minor",
+    "name": "Tríada de A menor: notas",
+    "category": "Harmony",
+    "interactionType": "Quiz",
+    "objectiveDifficulty": 3,
+    "suggestedDurationSeconds": 90,
+    "instructions": "¿Cuáles son las 3 notas de la tríada de A menor?",
+    "pattern": { "question": "¿Cuáles son las 3 notas de la tríada de A menor?", "options": ["A-C-E", "A-C#-E", "A-C-Eb", "A-D-E"], "correctIndex": 0 }
+  },
+  {
+    "key": "harmony-quiz-interval-perfect-5th",
+    "name": "Intervalos: 5ta justa",
+    "category": "Harmony",
+    "interactionType": "Quiz",
+    "objectiveDifficulty": 4,
+    "suggestedDurationSeconds": 90,
+    "instructions": "¿A qué nota corresponde una 5ta justa arriba de D?",
+    "pattern": { "question": "¿A qué nota corresponde una 5ta justa arriba de D?", "options": ["A", "G", "A#", "B"], "correctIndex": 0 }
+  },
+  {
+    "key": "harmony-quiz-interval-major-3rd",
+    "name": "Intervalos: 3ra mayor",
+    "category": "Harmony",
+    "interactionType": "Quiz",
+    "objectiveDifficulty": 4,
+    "suggestedDurationSeconds": 90,
+    "instructions": "¿A qué nota corresponde una 3ra mayor arriba de F?",
+    "pattern": { "question": "¿A qué nota corresponde una 3ra mayor arriba de F?", "options": ["A", "Ab", "G", "A#"], "correctIndex": 0 }
+  },
+  {
+    "key": "harmony-quiz-key-signature-d-major",
+    "name": "Armadura de D mayor",
+    "category": "Harmony",
+    "interactionType": "Quiz",
+    "objectiveDifficulty": 6,
+    "suggestedDurationSeconds": 100,
+    "instructions": "¿Cuántos sostenidos tiene la armadura de D mayor?",
+    "pattern": { "question": "¿Cuántos sostenidos tiene la armadura de D mayor?", "options": ["2", "1", "3", "0"], "correctIndex": 0 }
+  },
+  {
+    "key": "harmony-quiz-key-signature-f-major",
+    "name": "Armadura de F mayor",
+    "category": "Harmony",
+    "interactionType": "Quiz",
+    "objectiveDifficulty": 6,
+    "suggestedDurationSeconds": 100,
+    "instructions": "¿Cuántos bemoles tiene la armadura de F mayor?",
+    "pattern": { "question": "¿Cuántos bemoles tiene la armadura de F mayor?", "options": ["1", "0", "2", "3"], "correctIndex": 0 }
+  },
+  {
+    "key": "harmony-quiz-seventh-chord-tones",
+    "name": "Acordes de séptima: G7",
+    "category": "Harmony",
+    "interactionType": "Quiz",
+    "objectiveDifficulty": 6,
+    "suggestedDurationSeconds": 100,
+    "instructions": "¿Cuál es la 7ma de G7?",
+    "pattern": { "question": "¿Cuál es la 7ma de G7?", "options": ["F", "F#", "Gb", "E"], "correctIndex": 0 }
+  },
+  {
+    "key": "harmony-quiz-relative-major",
+    "name": "Relativas mayores",
+    "category": "Harmony",
+    "interactionType": "Quiz",
+    "objectiveDifficulty": 5,
+    "suggestedDurationSeconds": 90,
+    "instructions": "¿Cuál es la relativa mayor de E menor?",
+    "pattern": { "question": "¿Cuál es la relativa mayor de E menor?", "options": ["G mayor", "C mayor", "D mayor", "A mayor"], "correctIndex": 0 }
+  },
+  {
+    "key": "harmony-quiz-circle-of-fifths-2",
+    "name": "Círculo de quintas: vecinos de D",
+    "category": "Harmony",
+    "interactionType": "Quiz",
+    "objectiveDifficulty": 6,
+    "suggestedDurationSeconds": 100,
+    "instructions": "En el círculo de quintas, ¿qué tonalidad está inmediatamente antes de D (sentido antihorario)?",
+    "pattern": { "question": "En el círculo de quintas, ¿qué tonalidad está inmediatamente antes de D (sentido antihorario)?", "options": ["G", "A", "C", "E"], "correctIndex": 0 }
+  },
+
+  {
+    "key": "rhythm-dotted-quarter",
+    "name": "Negra con puntillo",
+    "category": "Rhythm",
+    "interactionType": "MetronomeGuided",
+    "objectiveDifficulty": 6,
+    "suggestedDurationSeconds": 180,
+    "instructions": "Tocá el patrón negra con puntillo + corchea, sintiendo bien el desplazamiento del acento.",
+    "pattern": { "bpm": 80, "pattern": ["R-dotted", "8", "R-dotted", "8"], "timerSeconds": 180 }
+  },
+  {
+    "key": "rhythm-triplets-intro",
+    "name": "Introducción a los tresillos",
+    "category": "Rhythm",
+    "interactionType": "MetronomeGuided",
+    "objectiveDifficulty": 7,
+    "suggestedDurationSeconds": 180,
+    "instructions": "Tocá tresillos de negra parejos en la fundamental, contando 'tri-ple-ta' por tiempo.",
+    "pattern": { "bpm": 70, "pattern": ["R", "R", "R"], "timerSeconds": 180 }
+  },
+  {
+    "key": "rhythm-groove-root-fifth-octave",
+    "name": "Groove raíz-quinta-octava",
+    "category": "Rhythm",
+    "interactionType": "MetronomeGuided",
+    "objectiveDifficulty": 4,
+    "suggestedDurationSeconds": 210,
+    "instructions": "Patrón R-5-8-5 en corcheas, un clásico de línea de bajo simple.",
+    "pattern": { "bpm": 95, "pattern": ["R", "5", "8", "5"], "timerSeconds": 210 }
+  },
+  {
+    "key": "rhythm-halftime-feel",
+    "name": "Sensación de half-time",
+    "category": "Rhythm",
+    "interactionType": "MetronomeGuided",
+    "objectiveDifficulty": 5,
+    "suggestedDurationSeconds": 210,
+    "instructions": "Tocá la fundamental solo en el primer tiempo de cada compás de 4, dejando mucho espacio.",
+    "pattern": { "bpm": 100, "pattern": ["R", "-", "-", "-"], "timerSeconds": 210 }
+  },
+  {
+    "key": "rhythm-16th-note-groove-pattern",
+    "name": "Groove con semicorcheas mixtas",
+    "category": "Rhythm",
+    "interactionType": "MetronomeGuided",
+    "objectiveDifficulty": 8,
+    "suggestedDurationSeconds": 210,
+    "instructions": "Patrón R-R-8-R-R-8 en semicorcheas, típico de funk, sin perder el groove.",
+    "pattern": { "bpm": 88, "pattern": ["R", "R", "8", "R", "R", "8"], "timerSeconds": 210 }
+  },
+  {
+    "key": "rhythm-swing-feel-intro",
+    "name": "Introducción al swing",
+    "category": "Rhythm",
+    "interactionType": "MetronomeGuided",
+    "objectiveDifficulty": 7,
+    "suggestedDurationSeconds": 210,
+    "instructions": "Tocá corcheas con sensación de swing (larga-corta) en vez de parejas.",
+    "pattern": { "bpm": 90, "pattern": ["R-swing", "8-swing"], "timerSeconds": 210 }
+  },
+
+  {
+    "key": "scale-pentatonic-minor-a-box1",
+    "name": "Pentatónica menor de A — Posición 1",
+    "category": "Scales",
+    "interactionType": "FretboardInteractive",
+    "objectiveDifficulty": 4,
+    "suggestedDurationSeconds": 150,
+    "instructions": "Primera caja de la pentatónica menor de A, en posición abierta. Armala en el diagrama.",
+    "pattern": { "rootNote": "A", "scaleType": "minorPentatonic", "startFret": 0, "stringCount": 5 }
+  },
+  {
+    "key": "scale-pentatonic-minor-a-box2",
+    "name": "Pentatónica menor de A — Posición 2",
+    "category": "Scales",
+    "interactionType": "FretboardInteractive",
+    "objectiveDifficulty": 5,
+    "suggestedDurationSeconds": 150,
+    "instructions": "Segunda caja, un poco más arriba en el mástil. Mismas notas, otra figura.",
+    "pattern": { "rootNote": "A", "scaleType": "minorPentatonic", "startFret": 2, "stringCount": 5 }
+  },
+  {
+    "key": "scale-pentatonic-minor-a-box3",
+    "name": "Pentatónica menor de A — Posición 3",
+    "category": "Scales",
+    "interactionType": "FretboardInteractive",
+    "objectiveDifficulty": 5,
+    "suggestedDurationSeconds": 150,
+    "instructions": "Tercera caja, siguiendo la conexión hacia el agudo.",
+    "pattern": { "rootNote": "A", "scaleType": "minorPentatonic", "startFret": 5, "stringCount": 5 }
+  },
+  {
+    "key": "scale-pentatonic-minor-a-box4",
+    "name": "Pentatónica menor de A — Posición 4",
+    "category": "Scales",
+    "interactionType": "FretboardInteractive",
+    "objectiveDifficulty": 6,
+    "suggestedDurationSeconds": 150,
+    "instructions": "Cuarta caja, ya en la mitad superior del mástil.",
+    "pattern": { "rootNote": "A", "scaleType": "minorPentatonic", "startFret": 7, "stringCount": 5 }
+  },
+  {
+    "key": "scale-pentatonic-minor-a-box5",
+    "name": "Pentatónica menor de A — Posición 5",
+    "category": "Scales",
+    "interactionType": "FretboardInteractive",
+    "objectiveDifficulty": 6,
+    "suggestedDurationSeconds": 150,
+    "instructions": "Quinta y última caja, cierra el círculo antes de repetir la octava.",
+    "pattern": { "rootNote": "A", "scaleType": "minorPentatonic", "startFret": 10, "stringCount": 5 }
+  }
+]

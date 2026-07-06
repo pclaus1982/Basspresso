@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<ContentPage
+    x:Class="BassPracticeApp.SettingsPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="Ajustes">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="24" Spacing="18">
+            <Label Text="Ajustes de práctica" Style="{StaticResource Headline}" />
+            <Label Text="Como en Freeletics: elegí cuánto tiempo y qué días, y la rutina se arma sola." Style="{StaticResource SubHeadline}" />
+
+            <Frame Style="{StaticResource Card}">
+                <VerticalStackLayout Spacing="10">
+                    <Grid ColumnDefinitions="*,Auto">
+                        <Label Text="Minutos por día" FontSize="13" FontAttributes="Bold" />
+                        <Label Grid.Column="1" x:Name="MinutesValueLabel" TextColor="{StaticResource AppAccent}" FontAttributes="Bold" />
+                    </Grid>
+                    <Slider x:Name="MinutesSlider" Minimum="10" Maximum="60" ValueChanged="OnMinutesChanged"
+                            MinimumTrackColor="{StaticResource AppAccent}" MaximumTrackColor="{StaticResource AppSurface2}" ThumbColor="{StaticResource AppAccent}" />
+                    <Label Text="10 a 60 minutos, de a 5" Style="{StaticResource MutedLabel}" />
+                </VerticalStackLayout>
+            </Frame>
+
+            <Frame Style="{StaticResource Card}">
+                <VerticalStackLayout Spacing="12">
+                    <Label Text="Días de práctica" FontSize="13" FontAttributes="Bold" />
+                    <HorizontalStackLayout x:Name="DaysRow" Spacing="6" />
+                    <Label x:Name="DaysCountLabel" Style="{StaticResource MutedLabel}" />
+                </VerticalStackLayout>
+            </Frame>
+
+            <Button Text="Guardar" Clicked="OnSaveClicked" />
+            <Label x:Name="SavedLabel" Text="Guardado ✓" TextColor="{StaticResource AppGood}" IsVisible="False" HorizontalOptions="Center" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

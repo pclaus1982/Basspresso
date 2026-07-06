@@ -1,0 +1,23 @@
+[
+  {
+    "key": "plan-fretboard-fundamentals",
+    "name": "Fundamentos de mástil",
+    "goal": "Bajo en mano: técnica, fretboard y ritmo. Sin teoría, todo práctico.",
+    "totalSessions": 24,
+    "includedCategories": ["Warmup", "Technique", "Fretboard", "Rhythm"]
+  },
+  {
+    "key": "plan-no-bass-theory",
+    "name": "Sin bajo en mano",
+    "goal": "Teoría pura, para practicar en el colectivo o donde sea, sin el instrumento.",
+    "totalSessions": 12,
+    "includedCategories": ["Harmony"]
+  },
+  {
+    "key": "plan-harmony-path",
+    "name": "Camino a la armonía",
+    "goal": "Armonía aplicada: escalas, arpegios y teoría, en profundidad.",
+    "totalSessions": 24,
+    "includedCategories": ["Warmup", "Harmony", "Scales", "Arpeggios"]
+  }
+]

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<ContentPage
+    x:Class="BassPracticeApp.ChallengeRunPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="Desafío">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="24" Spacing="16">
+            <VerticalStackLayout Spacing="2">
+                <Label x:Name="ChallengeNameLabel" Style="{StaticResource Headline}" FontSize="22" />
+                <Grid ColumnDefinitions="*,Auto">
+                    <Label x:Name="StepLabel" Style="{StaticResource SubHeadline}" />
+                    <Label Grid.Column="1" x:Name="ElapsedLabel" FontAttributes="Bold" TextColor="{StaticResource AppAccent}" />
+                </Grid>
+            </VerticalStackLayout>
+
+            <ContentView x:Name="StepHost" />
+
+            <Button Text="Abandonar desafío" Style="{StaticResource GhostButton}" Clicked="OnAbandonClicked" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<ContentPage
+    x:Class="BassPracticeApp.ProgressPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:BassPracticeApp"
+    xmlns:controls="clr-namespace:BassPracticeApp.Controls"
+    Title="Progreso">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="24" Spacing="18">
+            <VerticalStackLayout Spacing="2">
+                <Label Text="Tu progreso" Style="{StaticResource Headline}" />
+                <Label Text="Últimos 14 días" Style="{StaticResource SubHeadline}" />
+            </VerticalStackLayout>
+
+            <HorizontalStackLayout Spacing="28">
+                <VerticalStackLayout>
+                    <Label x:Name="StreakStat" FontSize="26" FontAttributes="Bold" TextColor="{StaticResource AppAccent}" />
+                    <Label Text="racha actual" Style="{StaticResource MutedLabel}" />
+                </VerticalStackLayout>
+                <VerticalStackLayout>
+                    <Label x:Name="TotalTimeStat" FontSize="26" FontAttributes="Bold" TextColor="{StaticResource AppAccent}" />
+                    <Label Text="total practicado" Style="{StaticResource MutedLabel}" />
+                </VerticalStackLayout>
+                <VerticalStackLayout>
+                    <Label x:Name="ExerciseCountStat" FontSize="26" FontAttributes="Bold" TextColor="{StaticResource AppAccent}" />
+                    <Label Text="ejercicios completados" Style="{StaticResource MutedLabel}" />
+                </VerticalStackLayout>
+            </HorizontalStackLayout>
+
+            <Frame Style="{StaticResource Card}">
+                <VerticalStackLayout Spacing="10">
+                    <Label Text="Días practicados" FontSize="13" FontAttributes="Bold" />
+                    <HorizontalStackLayout x:Name="CalendarRow" Spacing="5" />
+                </VerticalStackLayout>
+            </Frame>
+
+            <Frame Style="{StaticResource Card}">
+                <VerticalStackLayout Spacing="10">
+                    <Label Text="Nivel por categoría" FontSize="13" FontAttributes="Bold" />
+                    <CollectionView x:Name="LevelsList" SelectionMode="None">
+                        <CollectionView.ItemTemplate>
+                            <DataTemplate x:DataType="local:CategoryLevelVm">
+                                <Grid ColumnDefinitions="30,100,*" ColumnSpacing="10" Margin="0,6">
+                                    <controls:CategoryBadgeView Grid.Column="0" Category="{Binding Category}" Size="26" />
+                                    <Label Grid.Column="1" Text="{Binding CategoryLabel}" Style="{StaticResource MutedLabel}" VerticalOptions="Center" />
+                                    <Label Grid.Column="2" FontSize="15" VerticalOptions="Center">
+                                        <Label.FormattedText>
+                                            <FormattedString>
+                                                <Span Text="{Binding FilledStars}" TextColor="{StaticResource AppAccent}" />
+                                                <Span Text="{Binding EmptyStars}" TextColor="{StaticResource AppSurface2}" />
+                                            </FormattedString>
+                                        </Label.FormattedText>
+                                    </Label>
+                                </Grid>
+                            </DataTemplate>
+                        </CollectionView.ItemTemplate>
+                    </CollectionView>
+                </VerticalStackLayout>
+            </Frame>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

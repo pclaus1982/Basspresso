@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<ContentPage
+    x:Class="BassPracticeApp.QuizExercisePage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="Teoría">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="24" Spacing="18">
+            <Label x:Name="CategoryLabel" Style="{StaticResource SubHeadline}" />
+            <Label x:Name="QuestionLabel" Style="{StaticResource Headline}" FontSize="20" />
+
+            <VerticalStackLayout x:Name="OptionsStack" Spacing="10" />
+
+            <Button x:Name="ContinueButton" Text="Continuar" Clicked="OnContinueClicked" IsVisible="False" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
